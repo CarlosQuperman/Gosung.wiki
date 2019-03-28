@@ -33,7 +33,7 @@
       [3차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhK0MfeaA0oKXkFBi5w)
       * 3차시 수업에서는 여러분들이 활용할 블록형 프로그래밍 언어에 대해 직접 실습해보는 시간을 가졌습니다.
       * 여러분들은 제어구조(순차, 반복, 선택)를 활용하여 모아나와 마우이가 문제를 해결할 수 있도록 도와주습니다.
-      * 저번 시간에 과제를 모두 해결하지 못한 친구들은 마저 해결해 보고 다른 과도 해결해봅시다!
+      * 저번 시간에 과제를 모두 해결하지 못한 친구들은 마저 해결해 보고 다른 과제도 해결해봅시다!
       * [모아나 프로그래밍 과제](http://partners.disney.com/hour-of-code/wayfinding-with-code)
       * 더 다양한 프로그래밍 과제에 도전하고 싶나요? Hour of Code를 이용해보세요! [아워오브코드](https://hourofcode.com/kr/learn)
      
