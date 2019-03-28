@@ -1,6 +1,16 @@
+#  참고 자료들
+
+* [2019 2학년 1학기 정보 교과 고성중학교 평가 계획](https://1drv.ms/t/s!Ap_wvyQpnrSFhK1ZosB2euUfQt6Pmg)
+* [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
+
+
 1. 1차시 수업
 
-[1차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhKUQigNNJ_2fFqTT0g)
+      [1차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhKUQigNNJ_2fFqTT0g)
+      * 1차시 수업에서는 선생님에 대한 소개와 정보 시간에 무엇을 배우는지에 대한 안내가 있었습니다.
+      * 정보 수업은 여러분의 정보문화 소양, 컴퓨팅 사고력, 협력적 문제해결력을 길러주는 시간입니다.
+      * 여러분은 코딩하는 공익 영상을 통해 정보 능력이 어떻게 우리를 편하게 해주는 지 알 수 있었고
+      * 미래사회의 직업 영상을 통해 미래사회 어떤 직업이 등장하고, 어떤 직업이 사라지게 될 지 알 수 있었습니다.
 
 2. 2차시 수업
 
