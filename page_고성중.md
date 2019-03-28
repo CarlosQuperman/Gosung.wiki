@@ -3,6 +3,7 @@
 * [2019 2학년 1학기 정보 교과 고성중학교 평가 계획](https://1drv.ms/t/s!Ap_wvyQpnrSFhK0wlNXsgPWeCfJZWA)
 * [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
 
+# 수업 자료들
 
 1. 1차시 수업 (2019.03.08)
 
@@ -28,8 +29,8 @@
 
 3. 3차시 수업 (2019.03.22)
 
-[3차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhK0MfeaA0oKXkFBi5w)
 
+      [3차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhK0MfeaA0oKXkFBi5w)
       * 3차시 수업에서는 여러분들이 활용할 블록형 프로그래밍 언어에 대해 직접 실습해보는 시간을 가졌습니다.
       * 여러분들은 제어구조(순차, 반복, 선택)를 활용하여 모아나와 마우이가 문제를 해결할 수 있도록 도와주습니다.
       * 저번 시간에 과제를 모두 해결하지 못한 친구들은 마저 해결해 보고 다른 과도 해결해봅시다!
@@ -38,8 +39,7 @@
      
 4. 4차시 수업 (2019.03.29)
 
-[4차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhK1DDdorqUttKQ9LNA)
-
+     [4차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhK1DDdorqUttKQ9LNA)
       * 4차시 수업에서는 정보 사회의 특성과 이에 따른 직업의 변화를 살펴봅시다.
       * 여러분들은 소프트웨어를 사용하고 있습니다. 여러분 주의에서 소프트웨어는 무엇일까요?
       * 여러분들이 희망는 직업과 정보 사회의 연관성에 대해 고민해보는 과제를 수행해봅시다! [과제](https://docs.google.com/forms/d/1gRl2G6TyGklTWmMPzDVn5JQAx4p5xmAvZ97o8OzZd3M/edit)
