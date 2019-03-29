@@ -41,6 +41,6 @@
 
      [4차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhK1DDdorqUttKQ9LNA)
       * 4차시 수업에서는 정보 사회의 특성과 이에 따른 직업의 변화를 살펴봅시다.
-      * 여러분들은 소프트웨어를 사용하고 있습니다. 여러분 주의에서 소프트웨어는 무엇일까요?
+      * 여러분들은 소프트웨어를 사용하고 있습니다. 여러분 주위에서 소프트웨어는 무엇일까요?
       * 여러분들이 희망는 직업과 정보 사회의 연관성에 대해 고민해보는 과제를 수행해봅시다! [과제](https://docs.google.com/forms/d/1gRl2G6TyGklTWmMPzDVn5JQAx4p5xmAvZ97o8OzZd3M/edit)
  
