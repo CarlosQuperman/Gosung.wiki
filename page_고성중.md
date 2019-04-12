@@ -56,6 +56,8 @@
 
 6. 5차시 수업 (2019.04.12) - 오늘 수업은 개인정보의 종류, 개인정보의 중요성, 개인정보가 유출되었을 때 일어날 수 있는 일에 대해 배해보고, 저작권의 개념과 저작권의 필요성, 내 저작물에 대해 저작권을 설정하는 방법에 대해 배워봅시다.
 
-* 수업중 과제! : [과제](https://docs.google.com/forms/d/1a6pMTFNxPUit3JpwrmGwWh9np0MTo_nJpeY7bJPLBhA/edit)
+* 수업중 과제! : [과제 2반](https://docs.google.com/forms/d/1a6pMTFNxPUit3JpwrmGwWh9np0MTo_nJpeY7bJPLBhA/edit)
+[과제 3반](https://docs.google.com/forms/d/1E92qORSiFBFpxf0tcDxpoM64H40fLkhkQqCvb42qs4Y/edit)
+
 여러분들의 ID를 적어보고, 여러분들의 ID에 나타난 개인정보의 종류와 그 의미, 내 아이디는 내 개인정보를 잘 숨기고 있는지 판단하고 새로운 여러분의 ID를 만들어봅시다.
  
