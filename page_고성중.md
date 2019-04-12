@@ -58,6 +58,7 @@
 
 * 수업중 과제! : [과제 2반](https://docs.google.com/forms/d/1a6pMTFNxPUit3JpwrmGwWh9np0MTo_nJpeY7bJPLBhA/edit)
 [과제 3반](https://docs.google.com/forms/d/1E92qORSiFBFpxf0tcDxpoM64H40fLkhkQqCvb42qs4Y/edit)
+[과제 1반](https://docs.google.com/forms/d/1VmBQ30SdHI2vlKa7A9560HiFIQSYy1NBGwgNDiGFCs8/edit)
 
 여러분들의 ID를 적어보고, 여러분들의 ID에 나타난 개인정보의 종류와 그 의미, 내 아이디는 내 개인정보를 잘 숨기고 있는지 판단하고 새로운 여러분의 ID를 만들어봅시다.
  
