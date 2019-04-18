@@ -61,4 +61,10 @@
 [과제 1반](https://docs.google.com/forms/d/1VmBQ30SdHI2vlKa7A9560HiFIQSYy1NBGwgNDiGFCs8/edit)
 
 여러분들의 ID를 적어보고, 여러분들의 ID에 나타난 개인정보의 종류와 그 의미, 내 아이디는 내 개인정보를 잘 숨기고 있는지 판단하고 새로운 여러분의 ID를 만들어봅시다.
+
+7. 6차시 수업 (2019.04.19) - 오늘 수업은 저작물과 저작권의 개념, 저작권이 필요한 이유, 내가 만든 저작물에 대한 권리 사항 표시인 CCL 기에 대해서 알아봅시다.
+
+ [5, 6차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhK86by_qtLRyH-lepQ)
+
+
  
