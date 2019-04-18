@@ -63,11 +63,11 @@
 여러분들의 ID를 적어보고, 여러분들의 ID에 나타난 개인정보의 종류와 그 의미, 내 아이디는 내 개인정보를 잘 숨기고 있는지 판단하고 새로운 여러분의 ID를 만들어봅시다.
 
 7. 6차시 수업 (2019.04.19) - 오늘 수업은 저작물과 저작권의 개념, 저작권이 필요한 이유, 내가 만든 저작물에 대한 권리 사항 표시인 CCL 기에 대해서 알아봅시다.
- [5차시 활동 정리](https://1drv.ms/x/s!Ap_wvyQpnrSFhLJFXq8G9lE0NrYYiw)
- [5, 6차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhK86by_qtLRyH-lepQ)
- [저작권 참고 기사 - 자막에서 글꼴까지 by 블로터](https://www.bloter.net/archives/260722)
- [저작권 참고 기사 - 법원, 토렌트 이용자 상대 합의금 장사에 제동 by 블로터](https://www.bloter.net/archives/253552)
- [저작권 참고 기사 - 미키 마우스의 5년 시한부 인생, 2024년에 저작권 소멸  by 하이퍼비스트](https://hypebeast.kr/2019/1/mickey-mouse-copyright-expire)
+ *[5차시 활동 정리](https://1drv.ms/x/s!Ap_wvyQpnrSFhLJFXq8G9lE0NrYYiw)
+ *[5, 6차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhK86by_qtLRyH-lepQ)
+ *[저작권 참고 기사 - 자막에서 글꼴까지 by 블로터](https://www.bloter.net/archives/260722)
+ *[저작권 참고 기사 - 법원, 토렌트 이용자 상대 합의금 장사에 제동 by 블로터](https://www.bloter.net/archives/253552)
+ *[저작권 참고 기사 - 미키 마우스의 5년 시한부 인생, 2024년에 저작권 소멸  by 하이퍼비스트](https://hypebeast.kr/2019/1/mickey-mouse-copyright-expire)
  
 
 
