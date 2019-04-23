@@ -50,9 +50,7 @@
       * 5차시 수업에서는 엔트리를 이용하여 기초적인 프로그래밍 실습을 해봅시다.
       * 엔트리 사이트에 접속하여 파일을 보고 아이디와 비밀번호 입력 후 로그인해보세요!
 
-[2학년 1반 엔트리 ID 비밀번호](https://1drv.ms/b/s!Ap_wvyQpnrSFhK9HQs6MOkuAKK9eNg)
-[2학년 2반 엔트리 ID 비밀번호](https://1drv.ms/b/s!Ap_wvyQpnrSFhK9IknLJGTbpvMjuww)
-[2학년 3반 엔트리 ID 비밀번호](https://1drv.ms/b/s!Ap_wvyQpnrSFhK9Jnfqj0PFfMfXccw)
+
 
 6. 5차시 수업 (2019.04.12) - 오늘 수업은 개인정보의 종류, 개인정보의 중요성, 개인정보가 유출되었을 때 일어날 수 있는 일에 대해 배해보고, 저작권의 개념과 저작권의 필요성, 내 저작물에 대해 저작권을 설정하는 방법에 대해 배워봅시다.
 
