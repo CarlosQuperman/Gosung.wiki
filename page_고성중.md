@@ -86,5 +86,10 @@
 - 우리가 사용하는 숫자를 컴퓨터가 이해할 수 있는 숫자와 연결할 수 있도록 약속을 맺고, 그 약속 안에서 길이와 크기를 조정함으로 우리는 컴퓨터와 소통할 수 있습니다!
 
 
+10 [9차시 수업 PPT](https://1drv.ms/p/s!Ap_wvyQpnrSFhMFlZh8w7t2zr2dVFw)
+[1반](https://1drv.ms/b/s!Ap_wvyQpnrSFhK9HQs6MOkuAKK9eNg)
+[2반](https://1drv.ms/b/s!Ap_wvyQpnrSFhK9IknLJGTbpvMjuww)
+[3반](https://1drv.ms/b/s!Ap_wvyQpnrSFhK9Jnfqj0PFfMfXccw)
+
 
  
