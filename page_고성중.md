@@ -97,6 +97,9 @@
 이전 차시 수업에서 디지털, 아날로그, 컴퓨터에서 문자와 숫자표현에 대해 알아봤다면 이번 수업 시간에는 우리 사람이 어떻게 정보를 수집학하고 분류하고 구조화하는지 알아 봅시다.
 
 [2019.05.31 수업 활동지 수행평가 2-#3] (https://1drv.ms/t/s!Ap_wvyQpnrSFhMNyLmdR38d-CJ_qQg)
+
+- 수행평가 활동지는 반드시! 다운로드 받은 후 제일 위에 파일 -> 다른 이름으로 저장 -> 바탕화면에 파일을 저장한 후 그 파일을 밑에 사이트를 이용하여 업로드합시다!
+
 [1반 제출](https://drive.google.com/open?id=1mXW8WLqGpCrjmElBK8Bf58IxFYNjsejntV80Zd-CjT4) 
 [2반 제출](https://drive.google.com/open?id=1JsIJCQj0Me20N94Hl_2V8kMLSu9-lhPCQ-yiPpqtQaA)
 [3반 제출](https://drive.google.com/open?id=1qS0xrdw97eJOCc7_6b4duz5g01nKFjOnf8Dj4VTndFY)
