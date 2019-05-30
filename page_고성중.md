@@ -98,8 +98,6 @@
 
 [2019.05.31 수업 활동지 수행평가 2-#3] (https://1drv.ms/t/s!Ap_wvyQpnrSFhMNyLmdR38d-CJ_qQg)
 
-- 수행평가 활동지는 반드시! 다운로드 받은 후 제일 위에 파일 -> 다른 이름으로 저장 -> 바탕화면에 파일을 저장한 후 그 파일을 밑에 사이트를 이용하여 업로드합시다!
+- 수행평가 활동지는 파일에 이름, 반, 번호를 적은 후 반드시! 다운로드 받은 후 제일 위에 파일 -> 다른 이름으로 저장 -> 바탕화면에 파일을 저장한 후 그 파일을 밑에 사이트를 이용하여 업로드합시다!
 
-[1반 제출](https://drive.google.com/open?id=1mXW8WLqGpCrjmElBK8Bf58IxFYNjsejntV80Zd-CjT4) 
-[2반 제출](https://drive.google.com/open?id=1JsIJCQj0Me20N94Hl_2V8kMLSu9-lhPCQ-yiPpqtQaA)
-[3반 제출](https://drive.google.com/open?id=1qS0xrdw97eJOCc7_6b4duz5g01nKFjOnf8Dj4VTndFY)
+[제출](https://script.google.com/macros/s/AKfycbxlGMZRgQ7IYXYryzXkZ3cD6c_8_6C2zTxufM_vQg/exec) 
