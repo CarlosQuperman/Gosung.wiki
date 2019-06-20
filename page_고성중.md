@@ -101,3 +101,19 @@
 - 수행평가 활동지는 파일에 이름, 반, 번호를 적은 후 반드시! 다운로드 받은 후 제일 위에 파일 -> 다른 이름으로 저장 -> 바탕화면에 파일을 저장한 후 그 파일을 밑에 사이트를 이용하여 업로드합시다!
 
 [제출](https://script.google.com/macros/s/AKfycbxlGMZRgQ7IYXYryzXkZ3cD6c_8_6C2zTxufM_vQg/exec) 
+
+12. 2019 06.21 
+
+[1반](https://1drv.ms/b/s!Ap_wvyQpnrSFhK9HQs6MOkuAKK9eNg)
+[2반](https://1drv.ms/b/s!Ap_wvyQpnrSFhK9IknLJGTbpvMjuww)
+[3반](https://1drv.ms/b/s!Ap_wvyQpnrSFhK9Jnfqj0PFfMfXccw)
+
+[엔트리 예제]
+
+[예제 한글 파일](https://1drv.ms/t/s!Ap_wvyQpnrSFhMlt8nBKvVv8FIiW5w)
+[굴러가는 엔트리 봇](https://1drv.ms/u/s!Ap_wvyQpnrSFhMo2g84OB2XHOIfs2w)
+[퀴즈왕 엔트리 봇](https://1drv.ms/u/s!Ap_wvyQpnrSFhMo4hwfZVkvuQna6HA)
+[로봇 고양이 피하기](https://1drv.ms/u/s!Ap_wvyQpnrSFhMo54G1HUUn9owFGUw)
+[빗방울 피하기](https://1drv.ms/u/s!Ap_wvyQpnrSFhMo3CpSgsteX7ZYLaw)
+
+
