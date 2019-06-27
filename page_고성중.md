@@ -116,4 +116,16 @@
 *[로봇 고양이 피하기](https://1drv.ms/u/s!Ap_wvyQpnrSFhMo54G1HUUn9owFGUw)
 *[빗방울 피하기](https://1drv.ms/u/s!Ap_wvyQpnrSFhMo3CpSgsteX7ZYLaw)
 
+13. 14차시 수업 (2019.06.28)
+
+      [수행평가#3 계획서 공백](https://1drv.ms/t/s!Ap_wvyQpnrSFhMp0wgmV3NZvPRSm1A)
+      [수행평가#3 계획서 기준](https://1drv.ms/t/s!Ap_wvyQpnrSFhMp2A7F9Qtru3uQXHg)
+      [수행평가#3 안내서](https://1drv.ms/t/s!Ap_wvyQpnrSFhMp39fTELR7n3RiTpQ)
+   
+      
+      * 저번 차시에 안내해드린 대로 수행평가#3을 진행합시다.
+      * 수행평가#3은 반드시 계획서와 엔트리 파일 2가지를 제출해야 합니다.
+      * 제출은 [제출]()을 눌러서 파일 2개를 올려주세요 파일 선택 후 업로드 후 메시지가 뜨면, F5를 누른 후 두번재 파일을 올려주세요
+
+
 
