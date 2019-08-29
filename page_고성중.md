@@ -16,6 +16,8 @@
 * 2차시 수업 PPT(https://1drv.ms/p/s!Ap_wvyQpnrSFhOQ6Ixru2cIvYj8w2g?e=PBJ6ab)
 * 2차시 수업은 저번 시간에 학습한 컴퓨팅 시스템, HW(하드웨어), SW(소프트웨어)에 대한 개념을 바탕으로 하드웨어와 소프트웨어가 어떻게 구성되어 있는지, 그리고 이들이 하는 역할은 무엇인지 알아보도록 합시다.
 * 학습지 파일 (https://1drv.ms/t/s!Ap_wvyQpnrSFhOQ_5VbZRMttw3UsWg?e=EKrpHZ)
+   - 파일을 다운받은 후 한글 프로그램이 실행되면 파일 - > 다른 이름으로 저장 -> 2학년 몇반 몇번 누구누구 수행1로 입력 후 
+     저장을 눌러주세요.
 * 제출은 [제출](https://script.google.com/macros/s/AKfycbxlGMZRgQ7IYXYryzXkZ3cD6c_8_6C2zTxufM_vQg/exec)을 눌러서 파일을 올려주세요 파일 선택 후 업로드 후 메시지가 뜨면 완성입니다 
 
      
