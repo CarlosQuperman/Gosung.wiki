@@ -10,5 +10,11 @@
 * 1차시 수업은 저번 1학기에 배웠던 내용들에 대한 간단한 소개 및 2학기에 배울 내용들에 대한 안내 + 1학기 수업 때 느꼈던 점, 1학기 수업에 대한 평가로 진행하도록 하겠습니다.
 * [2019 1차시 정보 수업 평가](https://drive.google.com/open?id=1hhRgvn7bnA-Tv2tB4_iohxctBc_zKf_W7sUPmAAJKu8)
 
+
+2. 2차시 수업(2019.08.29)
+
+* 학습지 파일 (https://1drv.ms/t/s!Ap_wvyQpnrSFhOQ_5VbZRMttw3UsWg?e=EKrpHZ)
+* 제출은 [제출](https://script.google.com/macros/s/AKfycbxlGMZRgQ7IYXYryzXkZ3cD6c_8_6C2zTxufM_vQg/exec)을 눌러서 파일을 올려주세요 파일 선택 후 업로드 후 메시지가 뜨면 완성입니다 
+
      
 
