@@ -1,6 +1,6 @@
 #  참고 자료들
 
-* [2019 2학년 2학기 정보 교과 고성중학교 평가 계획]()
+* [2019 2학년 2학기 정보 교과 고성중학교 평가 계획](https://1drv.ms/t/s!Ap_wvyQpnrSFhOQxNUmVWvAPkbpTig?e=KHTQoE)
 * [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
 
 # 수업 자료들
