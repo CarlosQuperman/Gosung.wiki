@@ -28,4 +28,11 @@
 * 점심 시간에 실습실을 개방해놓을테니 점심시간에 수행평가를 수행할 학생들은 실습실로 오시며 게임등을 이유로 오시는 학생들은 내보내도록 하겠습니다.
 
      
+4. 6차시 수업 (2019.18)
 
+* 6차시 수업 PPT(https://1drv.ms/p/s!Ap_wvyQpnrSFhPEC3enXmeAreVvBCQ?e=kS1dQR)
+* 지난 시간 동안 우리는 컴퓨터에서 HW(하드웨어), SW(소프트웨어), 컴퓨팅 시스템의 동작 과정에 대해 알아보았습니다. 이를 바탕으로 피지컬 컴퓨팅이란 무엇이고, 피지컬 컴퓨팅은 어떻게 구성되며, 어떤 과정을 거쳐 동작되는지 알아보고 실생활의 문제를 해결하기 위한 피지컬 컴퓨팅에 대해 생각해봅시다.
+* 피지컬 컴퓨팅 학습지(https://1drv.ms/t/s!Ap_wvyQpnrSFhPEB_1KlaObxolQoAg?e=KpX2Fb)
+* 1-3차 수행평가 과제는 11월 2일까지 업로드 된 것을 기준으로 평가하겠습니다.
+* 제출은 [제출](https://script.google.com/macros/s/AKfycbxlGMZRgQ7IYXYryzXkZ3cD6c_8_6C2zTxufM_vQg/exec)을 눌러서 파일을 올려주세요 파일 선택 후 업로드 후 메시지가 뜨면 완성입니다 
+ 
