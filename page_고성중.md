@@ -35,4 +35,9 @@
 * 피지컬 컴퓨팅 학습지(https://1drv.ms/t/s!Ap_wvyQpnrSFhPEB_1KlaObxolQoAg?e=KpX2Fb)
 * 1-3차 수행평가 과제는 11월 2일까지 업로드 된 것을 기준으로 평가하겠습니다.
 * 제출은 [제출](https://script.google.com/macros/s/AKfycbxlGMZRgQ7IYXYryzXkZ3cD6c_8_6C2zTxufM_vQg/exec)을 눌러서 파일을 올려주세요 파일 선택 후 업로드 후 메시지가 뜨면 완성입니다 
+
+5. 7차시 수업 (2019.10.25~)
+
+* 7차시 수업 이용 사이트(https://makecode.microbit.org/#)
+* 이번 시간부터 우리는 피지컬 컴퓨팅을 실제로 구현해보겠습니다.
  
