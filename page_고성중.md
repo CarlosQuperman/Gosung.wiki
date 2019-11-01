@@ -41,4 +41,10 @@
 * 7차시 수업 이용 사이트(https://makecode.microbit.org/#)
 * 이번 시간부터 우리는 피지컬 컴퓨팅을 실제로 구현해보겠습니다.
 * 제출은 [제출](https://script.google.com/macros/s/AKfycbxlGMZRgQ7IYXYryzXkZ3cD6c_8_6C2zTxufM_vQg/exec)을 눌러서 파일을 올려주세요 파일 선택 후 업로드 후 메시지가 뜨면 완성입니다 
+
+6. 8차시 수업 (2019.11.08)
+
+* 8차시 수업을 위한 프로그램 다운(https://playentry.org/#!/offlineEditor)
+* 사이트에 접속하여 Windows 64bit 프로그램을 다운받아 실행해주세요.
+
  
