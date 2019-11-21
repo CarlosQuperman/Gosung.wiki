@@ -52,6 +52,7 @@
 * 마지막 수행평가 수행을 위한 이용 사이트(https://makecode.microbit.org/#)
 * 마지막 수행평가 수행을 위한 파일 - 나눠준 프린트(https://1drv.ms/t/s!Ap_wvyQpnrSFhYQJdpPZ8v9HJ-FUHA?e=hJjhVn)
 * 마지막 수행평가 채점 기준 
+* 제출은 [제출](https://script.google.com/macros/s/AKfycbxlGMZRgQ7IYXYryzXkZ3cD6c_8_6C2zTxufM_vQg/exec)을 눌러서 파일을 올려주세요 파일 선택 후 업로드 후 메시지가 뜨면 완성입니다  
 
 40 - 피지컬 컴퓨팅 프로그래밍을 통해 해결할 수 있는 문제 상황을 만들고, 문제를 해결하기 위한 방법을 설계하고, 설계한 내용을 프로그래밍한 후 설계 내용이 담긴 프린트, 프로그래밍 파일을 모두 제출했을 시
 
